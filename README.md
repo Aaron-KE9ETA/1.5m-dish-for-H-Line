@@ -9,6 +9,10 @@ Every printed part fits an **Anycubic Kobra 3 Max** (420 × 420 × 500 mm bed). 
 - `parts_report.json`: sizes, volumes, strut and hoop lengths, surface-error estimate
 - `make_dish.py`: the parametric generator. Change the numbers at the top and re-run it (`pip install manifold3d trimesh numpy`, then `python3 make_dish.py stl`). `BED=240 python3 make_dish.py stl` makes the 4-segment version for a 250 mm bed
 
+## Printable Files
+
+https://www.thingiverse.com/thing:7455623
+
 ## Dish geometry (assumptions, all changeable in the script)
 
 | | |
