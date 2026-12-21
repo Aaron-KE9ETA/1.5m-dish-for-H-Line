@@ -12,6 +12,7 @@ Every printed part fits an **Anycubic Kobra 3 Max** (420 × 420 × 500 mm bed). 
 ## Printable Files
 
 https://www.thingiverse.com/thing:7455623
+
 **NOTE: First print has not been completed yet, and files will likely change before final version**
 
 ## Dish geometry (assumptions, all changeable in the script)
