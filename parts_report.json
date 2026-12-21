@@ -1,0 +1,158 @@
+{
+  "focal_length_mm": 600.0,
+  "f_over_D": 0.4,
+  "depth_mm": 234.375,
+  "n_ribs": 12,
+  "rib_joint_radii_mm": [
+    52.0,
+    415.5,
+    755.0
+  ],
+  "parts": [
+    {
+      "file": "rib_seg1.stl",
+      "qty": 12,
+      "size_mm": [
+        305.7,
+        306.2,
+        12.7
+      ],
+      "volume_cm3": 155.5,
+      "fits_bed": true,
+      "print": "flat side down, no supports"
+    },
+    {
+      "file": "rib_seg2.stl",
+      "qty": 12,
+      "size_mm": [
+        309.9,
+        310.4,
+        12.0
+      ],
+      "volume_cm3": 135.7,
+      "fits_bed": true,
+      "print": "flat side down, no supports"
+    },
+    {
+      "file": "splice_outer_j1.stl",
+      "qty": 12,
+      "size_mm": [
+        56.2,
+        99.6,
+        4.0
+      ],
+      "volume_cm3": 20.5,
+      "fits_bed": true,
+      "print": "flat, no supports"
+    },
+    {
+      "file": "splice_inner_j1.stl",
+      "qty": 12,
+      "size_mm": [
+        94.4,
+        94.6,
+        6.5
+      ],
+      "volume_cm3": 22.4,
+      "fits_bed": true,
+      "print": "flat, no supports"
+    },
+    {
+      "file": "hub.stl",
+      "qty": 1,
+      "size_mm": [
+        200.0,
+        200.0,
+        58.8
+      ],
+      "volume_cm3": 779.1,
+      "fits_bed": true,
+      "print": "base down, no supports"
+    },
+    {
+      "file": "rim_strut_bracket.stl",
+      "qty": 4,
+      "size_mm": [
+        113.9,
+        129.7,
+        31.4
+      ],
+      "volume_cm3": 73.9,
+      "fits_bed": true,
+      "print": "plate down, no supports (bore may want tree supports)"
+    },
+    {
+      "file": "feed_collar.stl",
+      "qty": 1,
+      "size_mm": [
+        230.3,
+        230.3,
+        40.0
+      ],
+      "volume_cm3": 169.4,
+      "fits_bed": true,
+      "print": "upright, no supports"
+    },
+    {
+      "file": "collar_strut_socket.stl",
+      "qty": 4,
+      "size_mm": [
+        63.1,
+        64.7,
+        31.4
+      ],
+      "volume_cm3": 38.9,
+      "fits_bed": true,
+      "print": "tab down, no supports (bore may want tree supports)"
+    }
+  ],
+  "strut": {
+    "material": "1/2 in EMT conduit (17.9 mm OD)",
+    "socket_to_socket_mm": 782.5,
+    "cut_length_mm": 770.0,
+    "angle_above_horizontal_deg": 29.1
+  },
+  "hoops": [
+    {
+      "radius_mm": 330.0,
+      "pex_length_mm": 2073.0
+    },
+    {
+      "radius_mm": 540.0,
+      "pex_length_mm": 3393.0
+    },
+    {
+      "radius_mm": 735.0,
+      "pex_length_mm": 4618.0
+    }
+  ],
+  "surface_error_estimate": {
+    "model": "tensioned membrane between ribs and hoops (pessimistic)",
+    "max_normal_error_mm": 6.019954966761814,
+    "rms_normal_error_mm": 1.8128232744250983,
+    "ruze_efficiency": 0.9884179119477376,
+    "per_ring_max_mm": [
+      [
+        104,
+        330,
+        2.6
+      ],
+      [
+        330,
+        540,
+        5.5
+      ],
+      [
+        540,
+        735,
+        6.0
+      ],
+      [
+        735,
+        750,
+        0.0
+      ]
+    ],
+    "wavelength_mm": 211.06114065571677
+  }
+}
